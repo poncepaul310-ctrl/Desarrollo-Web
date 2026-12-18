@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>SHYNO | Sistema para Restaurantes</title>
+    <title>MesaAula | Sistema para Restaurantes</title>
 
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
@@ -70,6 +70,7 @@
             transition: color 0.3s;
         }
 
+        .nav-link:focus-visible,
         .nav-link:hover {
             color: var(--acento) !important;
         }
@@ -183,6 +184,16 @@
             text-decoration: underline;
         }
 
+        .btn:focus-visible, a:focus-visible {
+            outline: 3px solid #b65c00;
+            outline-offset: 3px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { transition: none !important; }
+        }
+
         /* Adaptación a celulares */
         @media (max-width: 768px) {
             header h1 {
@@ -217,8 +228,9 @@
     <!-- ENCABEZADO -->
     <header>
         <div class="container text-center">
-            <h1>SHYNO</h1>
-            <p>Sistema de administración y facturación para restaurantes</p>
+            <h1>MesaAula</h1>
+            <h2 class="h5 fw-normal">Sistema de administración y facturación para restaurantes</h2>
+            <p class="small mt-2">Prototipo académico de gestión gastronómica</p>
         </div>
     </header>
 
@@ -226,7 +238,7 @@
     <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
         <div class="container">
 
-            <a class="navbar-brand" href="#inicio">SHYNO</a>
+            <a class="navbar-brand" href="#inicio">MesaAula</a>
 
             <button class="navbar-toggler" type="button"
                     data-bs-toggle="collapse"
@@ -273,13 +285,13 @@
 
                     <div class="col-lg-8 mx-auto text-center">
 
-                        <h2>Bienvenidos a SHYNO</h2>
+                        <h2>Bienvenidos a MesaAula</h2>
 
                         <p class="mt-4">
-                            SHYNO es un sistema web diseñado para facilitar
+                            MesaAula es un sistema web diseñado para facilitar
                             la administración de restaurantes.
 
-                            Permite gestionar pedidos, ventas y facturación
+                            Propone gestionar pedidos, ventas y facturación
                             desde una misma plataforma, ayudando a mantener
                             organizada la información del negocio y mejorar
                             la atención al cliente.
@@ -321,28 +333,8 @@
 
                     <div class="col-md-6">
 
-                        <h3>Conoce SHYNO</h3>
-
-                        <p>
-                            SHYNO es una propuesta tecnológica orientada
-                            a mejorar la organización y administración
-                            de los restaurantes.
-                        </p>
-
-                        <p>
-                            Nuestro sistema busca facilitar el registro
-                            de pedidos, el control de ventas y los
-                            procesos de facturación mediante una
-                            plataforma sencilla y organizada.
-                        </p>
-
-                        <p>
-                            Nuestro objetivo es apoyar a los negocios
-                            gastronómicos mediante herramientas digitales
-                            que permitan optimizar sus actividades
-                            diarias y ofrecer una mejor atención
-                            a sus clientes.
-                        </p>
+                        <h3>Conoce MesaAula</h3>
+                        <p>MesaAula es una propuesta académica de sistema web diseñada para facilitar la administración de restaurantes mediante herramientas digitales que permiten organizar y controlar las actividades del negocio. Nuestro proyecto busca ofrecer una solución práctica y sencilla para gestionar pedidos, registrar ventas y realizar procesos de facturación desde una misma plataforma en una futura implementación. Está pensado para ayudar a los propietarios y trabajadores de restaurantes a mantener su información organizada, reducir tareas manuales y mejorar la atención al cliente. Además, busca centralizar diferentes actividades del establecimiento, facilitando el control de sus operaciones. MesaAula tiene como propósito optimizar la gestión diaria de los negocios gastronómicos, utilizando la tecnología para lograr procesos más eficientes, ordenados y accesibles.</p>
 
                         <a href="Integrante2/quienes-somos.html"
                            class="btn btn-personalizado">
@@ -364,14 +356,14 @@
                 </h2>
 
                 <p class="text-center mb-5">
-                    SHYNO reúne diferentes herramientas para facilitar
+                    MesaAula reúne diferentes herramientas para facilitar
                     la administración de un restaurante.
                 </p>
 
-                <div class="row g-4">
+                <ul class="row g-4 list-unstyled">
 
                     <!-- Servicio 1 -->
-                    <div class="col-md-6 col-lg-4">
+                    <li class="col-md-6 col-lg-4">
 
                         <article class="card p-3">
 
@@ -394,10 +386,10 @@
 
                             </div>
                         </article>
-                    </div>
+                    </li>
 
                     <!-- Servicio 2 -->
-                    <div class="col-md-6 col-lg-4">
+                    <li class="col-md-6 col-lg-4">
 
                         <article class="card p-3">
 
@@ -420,10 +412,10 @@
 
                             </div>
                         </article>
-                    </div>
+                    </li>
 
                     <!-- Servicio 3 -->
-                    <div class="col-md-6 col-lg-4">
+                    <li class="col-md-6 col-lg-4">
 
                         <article class="card p-3">
 
@@ -447,9 +439,9 @@
 
                             </div>
                         </article>
-                    </div>
+                    </li>
 
-                </div>
+                </ul>
 
                 <!-- VIDEO -->
                 <div class="row mt-5">
@@ -471,6 +463,7 @@
 
                             <iframe
                                 src="https://www.youtube.com/embed/4Sq0pB7J3Ng"
+                                loading="lazy"
                                 title="Sistema de punto de venta para restaurantes"
                                 allowfullscreen>
                             </iframe>
@@ -505,8 +498,7 @@
                 </h2>
 
                 <p class="text-center mb-5">
-                    Si deseas conocer más sobre SHYNO,
-                    puedes completar el siguiente formulario.
+                    Prueba el formulario de contacto de MesaAula. No se enviarán datos ni mensajes reales.
                 </p>
 
                 <div class="row g-4">
@@ -587,9 +579,10 @@
 
                                     <button type="submit"
                                             class="btn btn-personalizado">
-                                        Preparar correo
+                                        Probar formulario
                                     </button>
 
+                                    <p id="estadoFormulario" class="mt-3 mb-0" role="status" aria-live="polite"></p>
                                 </form>
 
                             </div>
@@ -606,44 +599,23 @@
                             </h3>
 
                             <p>
-                                SHYNO es una propuesta de sistema web
+                                MesaAula es una propuesta de sistema web
                                 para mejorar la administración
                                 de restaurantes.
                             </p>
 
-                            <p>
-                                Puedes comunicarte con el equipo
-                                mediante los siguientes medios.
-                            </p>
-
+                            <p class="small">Datos de referencia para este prototipo académico; no corresponden a una empresa real.</p>
+                            <ul class="list-unstyled">
+                                <li><strong>Correo:</strong> contacto@mesaaula.example</li>
+                                <li><strong>Teléfono:</strong> +593 00 000 0000 (ejemplo)</li>
+                                <li><strong>Dirección referencial:</strong> Quito, Ecuador (sin oficina física)</li>
+                                <li><strong>Horario de ejemplo:</strong> lunes a viernes, 08:00 a 17:00</li>
+                            </ul>
                             <div class="d-grid gap-3">
-
-                                <a href="mailto:contacto@ejemplo.com"
-                                   class="btn btn-outline-primary">
-                                    Correo electrónico
-                                </a>
-
-                                <a href="https://www.facebook.com/"
-                                   target="_blank"
-                                   rel="noopener noreferrer"
-                                   class="btn btn-outline-primary">
-                                    Facebook
-                                </a>
-
-                                <a href="https://www.google.com/maps"
-                                   target="_blank"
-                                   rel="noopener noreferrer"
-                                   class="btn btn-outline-primary">
-                                    Ver ubicación
-                                </a>
-
+                                <a href="mailto:contacto@mesaaula.example" class="btn btn-outline-primary">Correo de ejemplo</a>
+                                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary">Facebook (referencia)</a>
+                                <a href="https://www.google.com/maps/search/?api=1&amp;query=Quito%2C+Ecuador" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary">Ver ubicación de referencia</a>
                             </div>
-
-                            <p class="small mt-4">
-                                Nota: Los enlaces de contacto son
-                                ejemplos y deben reemplazarse
-                                por los datos reales del proyecto.
-                            </p>
 
                         </aside>
 
@@ -659,16 +631,16 @@
 
         <div class="container text-center">
 
-            <h3 class="h5">SHYNO</h3>
+            <h3 class="h5">MesaAula</h3>
 
             <p>
                 Sistema de administración y facturación
                 para restaurantes.
             </p>
 
-            <p class="mb-0">
-                Proyecto académico de Desarrollo de Aplicaciones Web
-            </p>
+            <h3 class="h6">Desarrollado por</h3>
+            <p class="mb-2">Gino Paul Ponce Quezada · Gissela (GisselaM935) · Anderson Marcillo · Daniela (daniela1918)</p>
+            <p class="mb-0">Universidad Estatal Amazónica · Desarrollo de Aplicaciones Web · 2026</p>
 
         </div>
 
@@ -677,33 +649,14 @@
     <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-    <!-- Funcionamiento demostrativo del formulario -->
+    <!-- Validación demostrativa del formulario: no transmite datos a terceros -->
     <script>
-        document.getElementById("formularioContacto")
-            .addEventListener("submit", function(event) {
-
-                event.preventDefault();
-
-                const nombre = document.getElementById("nombre").value;
-                const correo = document.getElementById("correo").value;
-                const asunto = document.getElementById("asunto").value;
-                const mensaje = document.getElementById("mensaje").value;
-
-                const destinatario = "contacto@ejemplo.com";
-
-                const cuerpo =
-                    "Nombre: " + nombre + "\n" +
-                    "Correo: " + correo + "\n\n" +
-                    "Mensaje:\n" + mensaje;
-
-                const enlace =
-                    "mailto:" + destinatario +
-                    "?subject=" + encodeURIComponent(asunto) +
-                    "&body=" + encodeURIComponent(cuerpo);
-
-                window.location.href = enlace;
-            });
+        document.getElementById("formularioContacto").addEventListener("submit", function(event) {
+            event.preventDefault();
+            document.getElementById("estadoFormulario").textContent =
+                "Formulario validado correctamente. Esta demostración no envía mensajes.";
+            this.reset();
+        });
     </script>
-
 </body>
 </html>
