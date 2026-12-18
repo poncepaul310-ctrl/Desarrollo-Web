@@ -1,6 +1,6 @@
-# MesaAula — Desarrollo de Aplicaciones Web
+# Dangi — Desarrollo de Aplicaciones Web
 
-Proyecto académico de la Universidad Estatal Amazónica, 2026. MesaAula es un prototipo informativo para presentar una propuesta de gestión de restaurantes; no es un sistema comercial ni procesa ventas o facturas reales.
+Proyecto académico de la Universidad Estatal Amazónica, 2026. Dangi es un prototipo informativo para presentar una propuesta de gestión de restaurantes; no es un sistema comercial ni procesa ventas o facturas reales.
 
 ## Abrir el proyecto
 
